@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="assets/repository-banner.svg" width="100%" alt="KURA RoboCup Asia-Pacific 2025 competition robotics" />
+  <br /><br />
+  <a href="https://github.com/Hasan-Al-Hussein"><img src="https://img.shields.io/badge/ENGINEERING_PORTFOLIO-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Back to Hasan Al Hussein's engineering portfolio" /></a>
+</div>
+
 # KURA RoboCup Asia-Pacific 2025
 
 > Humanoid robot football at ADNEC, Abu Dhabi. C++ behavior tuning, crabwalk adjustment, and set-piece positioning for Khalifa University Robotics Athletes.
